@@ -1,5 +1,10 @@
 # DrTechno_GuestOrderAssign
 
+[![Version](https://img.shields.io/badge/version-1.1.2-0A66C2.svg)](https://github.com/marvikonvic/DrTechno_GuestOrderAssign-Public)
+[![Magento](https://img.shields.io/badge/Magento-2.4.6--2.4.9-EE672F.svg?logo=magento&logoColor=white)](https://github.com/marvikonvic/DrTechno_GuestOrderAssign-Public)
+[![PHP](https://img.shields.io/badge/PHP-8.2%2B-777BB4.svg?logo=php&logoColor=white)](https://www.php.net/)
+[![License](https://img.shields.io/badge/license-MB%20Perpetual%20Module%20License-6F42C1.svg)](LICENSE.md)
+
 Magento 2 module for assigning guest orders to registered customer accounts automatically or from Admin.
 
 [Srpski](#srpski) | [English](#english)
